@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Decision Oracle | Tryambakam OASIS</title>
+    <meta
+      name="description"
+      content="Make conscious decisions with clarity, not anxiety or fear. HRV tracking, Tattva cycles, and weekly foresight integration."
+    />
+    <meta
+      name="keywords"
+      content="decision oracle, conscious decisions, HRV tracking, tattva cycles, foresight integration, clarity"
+    />
+    <meta name="author" content="Tryambakam OASIS" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Decision Oracle | Tryambakam OASIS" />
+    <meta
+      property="og:description"
+      content="Make conscious decisions with clarity, not anxiety or fear. HRV tracking, Tattva cycles, and weekly foresight integration."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tryambakam.oasis/decision-oracle" />
+    <meta property="og:site_name" content="Tryambakam OASIS" />
+
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="stylesheet" href="https://use.typekit.net/qsy7khk.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/base.css" />
+
+    <style>
+      .placeholder-page {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+        position: relative;
+      }
+
+      .placeholder-header {
+        margin-bottom: 3rem;
+      }
+
+      .placeholder-title {
+        font-family: 'stinger-variable', sans-serif;
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: 400;
+        line-height: 0.9;
+        margin: 0 0 1rem 0;
+        color: var(--color-title);
+      }
+
+      .placeholder-subtitle {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(1.2rem, 3vw, 2rem);
+        font-weight: 300;
+        margin: 0 0 2rem 0;
+        opacity: 0.8;
+      }
+
+      .placeholder-content {
+        max-width: 600px;
+        margin: 0 auto 3rem auto;
+      }
+
+      .placeholder-description {
+        font-family: 'Inter', sans-serif;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+      }
+
+      .oracle-features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+      }
+
+      .feature-item {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.9rem;
+        text-align: center;
+        padding: 1.5rem 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.03);
+        opacity: 0.9;
+        transition: all 0.3s ease;
+      }
+
+      .feature-item:hover {
+        border-color: rgba(255, 255, 255, 0.4);
+        background: rgba(255, 255, 255, 0.08);
+        transform: translateY(-3px);
+      }
+
+      .feature-icon {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+
+      .premium-badge {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #d4af37;
+        margin: 1rem 0;
+        opacity: 0.9;
+      }
+
+      .coming-soon {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        padding: 1rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: rgba(255, 255, 255, 0.05);
+        margin-bottom: 3rem;
+        display: inline-block;
+      }
+
+      .back-link {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        padding: 0.8rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: transparent;
+        color: var(--color-text);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-block;
+      }
+
+      .back-link:hover {
+        background: #ffffff;
+        color: #0a0a0a;
+        border-color: #ffffff;
+        transform: translateY(-1px);
+      }
+
+      .premium-accent {
+        position: absolute;
+        top: 12%;
+        right: 8%;
+        width: 100px;
+        height: 100px;
+        border: 2px solid rgba(212, 175, 55, 0.2);
+        border-radius: 50%;
+        opacity: 0.4;
+      }
+
+      .premium-accent::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 60px;
+        height: 60px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .premium-accent-2 {
+        position: absolute;
+        bottom: 18%;
+        left: 10%;
+        width: 120px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+        opacity: 0.5;
+      }
+
+      @media (max-width: 768px) {
+        .placeholder-page {
+          padding: 1rem;
+        }
+
+        .premium-accent,
+        .premium-accent-2 {
+          display: none;
+        }
+
+        .oracle-features {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body class="loading">
+    <main>
+      <div class="placeholder-page">
+        <div class="premium-accent"></div>
+        <div class="premium-accent-2"></div>
+
+        <div class="placeholder-header">
+          <h1 class="placeholder-title">Decision Oracle</h1>
+          <p class="placeholder-subtitle">Consciousness-Based Decision Making</p>
+        </div>
+
+        <div class="placeholder-content">
+          <p class="placeholder-description">
+            Make decisions with clarity, not anxiety or fear clouding judgment. HRV tracking. Tattva
+            cycles. Weekly foresight integration for conscious decision making.
+          </p>
+
+          <div class="oracle-features">
+            <div class="feature-item">
+              <span class="feature-icon">📊</span>
+              HRV Tracking
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🔄</span>
+              Tattva Cycles
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🔮</span>
+              Weekly Foresight
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">⏰</span>
+              Optimal Timing
+            </div>
+          </div>
+
+          <p class="placeholder-description">
+            A dashboard showing when to act, when to wait for optimal timing. Premium. Scientific.
+            Safe. Consciousness-based decision making for complete life transformation.
+          </p>
+
+          <div class="premium-badge">✦ Premium Scientific Consciousness Technology ✦</div>
+
+          <div class="coming-soon">Coming Soon: Oracle Dashboard Access</div>
+        </div>
+
+        <a href="index.html" class="back-link">← Return to Tryambakam OASIS</a>
+      </div>
+    </main>
+
+    <script>
+      // Remove loading class when page loads
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.classList.remove('loading');
+      });
+    </script>
+  </body>
+</html>

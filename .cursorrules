@@ -1,0 +1,39 @@
+# Tryambakam OASIS - Cursor AI Rules
+
+## Core Philosophy
+- **Witness Awareness**: Code with consciousness and compassion
+- **Transformative Impact**: Every change should serve transformation
+- **Lightweight Performance**: No unnecessary complexity
+- **User Experience**: Design for consciousness expansion
+
+## Code Standards
+- Use modern JavaScript (ES6+)
+- Prefer functional programming patterns
+- Keep functions small and focused (< 30 lines)
+- Use descriptive naming conventions
+- Maintain accessibility (WCAG compliance)
+
+## Project Structure
+- HTML files in root directory
+- CSS in `/css/` directory
+- JavaScript modules in `/js/` directory
+- Images in `/img/` directory
+- Assets (3D models) in `/assets/` directory
+
+## Development Workflow
+- Use `bun run dev` for development
+- Use `bun run build` for production builds
+- Format code with `bun run format`
+- Lint code with `bun run lint`
+
+## Content Guidelines
+- Write copy that blends Alan Watts philosophy with compassionate humor
+- Use single punchy lines instead of paragraphs
+- Maintain mystical yet accessible tone
+- Focus on transformation and consciousness
+
+## Performance Priorities
+- WebGL shaders over heavy 3D libraries
+- Progressive enhancement
+- Mobile-first responsive design
+- Minimal bundle sizes

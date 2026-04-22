@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thirteen Engines | Tryambakam OASIS</title>
+    <meta
+      name="description"
+      content="Explore coordination tools: Temporal Mapping, Kosha Integration, HD Gate Synthesis, and more for coordination expansion."
+    />
+    <meta
+      name="keywords"
+      content="thirteen engines, coordination tools, temporal mapping, kosha integration, gene keys, biofield harmony"
+    />
+    <meta name="author" content="Tryambakam OASIS" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Thirteen Engines | Tryambakam OASIS" />
+    <meta
+      property="og:description"
+      content="Explore coordination tools: Temporal Mapping, Kosha Integration, HD Gate Synthesis, and more for coordination expansion."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tryambakam.oasis/thirteen-engines" />
+    <meta property="og:site_name" content="Tryambakam OASIS" />
+
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="stylesheet" href="https://use.typekit.net/qsy7khk.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/base.css" />
+
+    <style>
+      .placeholder-page {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+        position: relative;
+      }
+
+      .placeholder-header {
+        margin-bottom: 3rem;
+      }
+
+      .placeholder-title {
+        font-family: 'stinger-variable', sans-serif;
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: 400;
+        line-height: 0.9;
+        margin: 0 0 1rem 0;
+        color: var(--color-title);
+      }
+
+      .placeholder-subtitle {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(1.2rem, 3vw, 2rem);
+        font-weight: 300;
+        margin: 0 0 2rem 0;
+        opacity: 0.8;
+      }
+
+      .placeholder-content {
+        max-width: 700px;
+        margin: 0 auto 3rem auto;
+      }
+
+      .placeholder-description {
+        font-family: 'Inter', sans-serif;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+      }
+
+      .engines-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin: 2rem 0;
+        text-align: left;
+      }
+
+      .engine-item {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.9rem;
+        padding: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.02);
+        opacity: 0.9;
+        transition: all 0.3s ease;
+      }
+
+      .engine-item:hover {
+        border-color: rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.05);
+        transform: translateY(-2px);
+      }
+
+      .coming-soon {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        padding: 1rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        background: rgba(255, 255, 255, 0.08);
+        margin-bottom: 3rem;
+        display: inline-block;
+      }
+
+      .back-link {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        padding: 0.8rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        background: transparent;
+        color: var(--color-text);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-block;
+      }
+
+      .back-link:hover {
+        background: rgba(255, 255, 255, 0.15);
+        border-color: rgba(255, 255, 255, 0.9);
+        transform: translateY(-3px);
+      }
+
+      .dynamic-accent {
+        position: absolute;
+        top: 8%;
+        right: 12%;
+        width: 100px;
+        height: 100px;
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        opacity: 0.3;
+      }
+
+      .dynamic-accent::before {
+        content: '';
+        position: absolute;
+        top: 25%;
+        left: 25%;
+        width: 50%;
+        height: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+      }
+
+      .dynamic-accent-2 {
+        position: absolute;
+        bottom: 12%;
+        left: 8%;
+        width: 80px;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.1),
+          rgba(255, 255, 255, 0.3),
+          rgba(255, 255, 255, 0.1)
+        );
+        opacity: 0.4;
+        transform: rotate(-30deg);
+      }
+
+      @media (max-width: 768px) {
+        .placeholder-page {
+          padding: 1rem;
+        }
+
+        .dynamic-accent,
+        .dynamic-accent-2 {
+          display: none;
+        }
+
+        .engines-grid {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body class="loading">
+    <main>
+      <div class="placeholder-page">
+        <div class="dynamic-accent"></div>
+        <div class="dynamic-accent-2"></div>
+
+        <div class="placeholder-header">
+          <h1 class="placeholder-title">Thirteen Engines</h1>
+          <p class="placeholder-subtitle">Consciousness Expansion Tools</p>
+        </div>
+
+        <div class="placeholder-content">
+          <p class="placeholder-description">
+            Temporal Mapping. Kosha Integration. HD Gate Synthesis for coordination expansion. Gene
+            Keys Activation. Enneagram Dynamics. Rāga Resonance creating biofield harmony.
+          </p>
+
+          <div class="engines-grid">
+            <div class="engine-item">Temporal Mapping</div>
+            <div class="engine-item">Kosha Integration</div>
+            <div class="engine-item">HD Gate Synthesis</div>
+            <div class="engine-item">Gene Keys Activation</div>
+            <div class="engine-item">Enneagram Dynamics</div>
+            <div class="engine-item">Rāga Resonance</div>
+            <div class="engine-item">HRV Coherence</div>
+            <div class="engine-item">Tattva Cycles</div>
+            <div class="engine-item">Nakshatra Navigation</div>
+            <div class="engine-item">Sonic Entrainment</div>
+            <div class="engine-item">Biofield Mapping</div>
+            <div class="engine-item">Purusha Witness</div>
+            <div class="engine-item">Consciousness Patterns</div>
+          </div>
+
+          <p class="placeholder-description">
+            HRV Coherence. Tattva Cycles. Nakshatra Navigation through cosmic coordination patterns.
+            Sonic Entrainment. Biofield Mapping. Purusha Witness awakening your inner observer.
+          </p>
+
+          <div class="coming-soon">Coming Soon: Engine Activation Portal</div>
+        </div>
+
+        <a href="index.html" class="back-link">← Return to Tryambakam OASIS</a>
+      </div>
+    </main>
+
+    <script>
+      // Remove loading class when page loads
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.classList.remove('loading');
+      });
+    </script>
+  </body>
+</html>

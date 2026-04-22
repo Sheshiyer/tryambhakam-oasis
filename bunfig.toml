@@ -1,0 +1,14 @@
+[install]
+# Save exact versions of dependencies
+save-exact = true
+
+# Use the fastest registry
+registry = "https://registry.npmjs.org"
+
+[run]
+# Enable hot reloading for development
+hot = true
+
+[bundle]
+# Bundle configuration (for future JS bundling)
+external = ["@types/*"]

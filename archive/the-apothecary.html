@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Apothecary | Tryambakam OASIS</title>
+    <meta
+      name="description"
+      content="Experience tangible alchemy - essential oils, mushroom extracts, sacred ceremonies, and orgone pyramids for coordination expansion."
+    />
+    <meta
+      name="keywords"
+      content="apothecary, alchemy, essential oils, mushroom extracts, sacred ceremonies, orgone pyramids, biofield resonance"
+    />
+    <meta name="author" content="Tryambakam OASIS" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="The Apothecary | Tryambakam OASIS" />
+    <meta
+      property="og:description"
+      content="Experience tangible alchemy - essential oils, mushroom extracts, sacred ceremonies, and orgone pyramids for coordination expansion."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tryambakam.oasis/the-apothecary" />
+    <meta property="og:site_name" content="Tryambakam OASIS" />
+
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="stylesheet" href="https://use.typekit.net/qsy7khk.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/base.css" />
+
+    <style>
+      .placeholder-page {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+        position: relative;
+      }
+
+      .placeholder-header {
+        margin-bottom: 3rem;
+      }
+
+      .placeholder-title {
+        font-family: 'stinger-variable', sans-serif;
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: 400;
+        line-height: 0.9;
+        margin: 0 0 1rem 0;
+        color: var(--color-title);
+      }
+
+      .placeholder-subtitle {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(1.2rem, 3vw, 2rem);
+        font-weight: 300;
+        margin: 0 0 2rem 0;
+        opacity: 0.8;
+      }
+
+      .placeholder-content {
+        max-width: 650px;
+        margin: 0 auto 3rem auto;
+      }
+
+      .placeholder-description {
+        font-family: 'Inter', sans-serif;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+      }
+
+      .alchemy-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin: 3rem 0;
+      }
+
+      .alchemy-item {
+        padding: 2rem 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.03);
+        text-align: center;
+        transition: all 0.3s ease;
+        position: relative;
+      }
+
+      .alchemy-item:hover {
+        border-color: rgba(255, 255, 255, 0.4);
+        background: rgba(255, 255, 255, 0.08);
+        transform: translateY(-5px) scale(1.02);
+      }
+
+      .alchemy-item:nth-child(odd) {
+        border-color: rgba(212, 175, 55, 0.3);
+      }
+
+      .alchemy-item:nth-child(odd):hover {
+        border-color: rgba(212, 175, 55, 0.6);
+        background: rgba(212, 175, 55, 0.1);
+      }
+
+      .alchemy-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        display: block;
+      }
+
+      .alchemy-name {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 1.1rem;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+        color: var(--color-title);
+      }
+
+      .alchemy-desc {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.9rem;
+        opacity: 0.8;
+        line-height: 1.4;
+      }
+
+      .luxury-note {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.9rem;
+        font-style: italic;
+        margin: 2rem 0;
+        padding: 1.5rem;
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        background: rgba(212, 175, 55, 0.05);
+        opacity: 0.9;
+        color: #d4af37;
+      }
+
+      .coming-soon {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        padding: 1rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: rgba(255, 255, 255, 0.05);
+        margin-bottom: 3rem;
+        display: inline-block;
+      }
+
+      .back-link {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        padding: 0.8rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: transparent;
+        color: var(--color-text);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-block;
+      }
+
+      .back-link:hover {
+        background: #ffffff;
+        color: #0a0a0a;
+        border-color: #ffffff;
+        transform: translateY(-1px);
+      }
+
+      .premium-accent {
+        position: absolute;
+        top: 10%;
+        right: 8%;
+        width: 0;
+        height: 0;
+        border-left: 40px solid transparent;
+        border-right: 40px solid transparent;
+        border-bottom: 60px solid rgba(212, 175, 55, 0.2);
+        opacity: 0.4;
+      }
+
+      .premium-accent-2 {
+        position: absolute;
+        bottom: 15%;
+        left: 6%;
+        width: 100px;
+        height: 100px;
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        transform: rotate(45deg);
+        opacity: 0.3;
+      }
+
+      .premium-accent-2::before {
+        content: '';
+        position: absolute;
+        top: 25%;
+        left: 25%;
+        width: 50%;
+        height: 50%;
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        transform: rotate(45deg);
+      }
+
+      @media (max-width: 768px) {
+        .placeholder-page {
+          padding: 1rem;
+        }
+
+        .premium-accent,
+        .premium-accent-2 {
+          display: none;
+        }
+
+        .alchemy-grid {
+          grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+          gap: 1rem;
+        }
+
+        .alchemy-item {
+          padding: 1.5rem 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body class="loading">
+    <main>
+      <div class="placeholder-page">
+        <div class="premium-accent"></div>
+        <div class="premium-accent-2"></div>
+
+        <div class="placeholder-header">
+          <h1 class="placeholder-title">The Apothecary</h1>
+          <p class="placeholder-subtitle">Tangible Alchemy & Sacred Tools</p>
+        </div>
+
+        <div class="placeholder-content">
+          <p class="placeholder-description">
+            Alchemy you can touch through sacred plant medicine and coordination tools. Essential
+            oils. Mushroom extracts. Sacred sage ceremonies for deep transformation.
+          </p>
+
+          <div class="alchemy-grid">
+            <div class="alchemy-item">
+              <span class="alchemy-icon">🌿</span>
+              <div class="alchemy-name">Essential Oils</div>
+              <div class="alchemy-desc">Sacred plant essences for coordination alignment</div>
+            </div>
+
+            <div class="alchemy-item">
+              <span class="alchemy-icon">🍄</span>
+              <div class="alchemy-name">Mushroom Extracts</div>
+              <div class="alchemy-desc">Adaptogenic compounds for mental clarity</div>
+            </div>
+
+            <div class="alchemy-item">
+              <span class="alchemy-icon">🔥</span>
+              <div class="alchemy-name">Sacred Ceremonies</div>
+              <div class="alchemy-desc">Ritual tools for transformation practices</div>
+            </div>
+
+            <div class="alchemy-item">
+              <span class="alchemy-icon">⚡</span>
+              <div class="alchemy-name">Orgone Pyramids</div>
+              <div class="alchemy-desc">Biofield amplification devices</div>
+            </div>
+          </div>
+
+          <p class="placeholder-description">
+            Orgone pyramids amplifying your biofield resonance and energy patterns naturally. Luxury
+            meets ancient wisdom in tangible form for coordination expansion.
+          </p>
+
+          <div class="luxury-note">
+            ✦ Luxury meets ancient wisdom in tangible form for coordination expansion ✦
+          </div>
+
+          <div class="coming-soon">Coming Soon: Apothecary Collection</div>
+        </div>
+
+        <a href="index.html" class="back-link">← Return to Tryambakam OASIS</a>
+      </div>
+    </main>
+
+    <script>
+      // Remove loading class when page loads
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.classList.remove('loading');
+      });
+    </script>
+  </body>
+</html>

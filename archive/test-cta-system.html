@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CTA System Test</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <style>
+      body {
+        padding: 2rem;
+        background: #0a0a0a;
+        color: #fff;
+      }
+      .test-section {
+        margin: 3rem 0;
+        padding: 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .content__text {
+        margin-bottom: 1rem;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CTA Management System Test</h1>
+
+    <div class="test-section">
+      <h2>Witness Yourself Section</h2>
+      <div class="content-wrap">
+        <div class="content">
+          <div class="title-wrap">
+            <span class="title title--up">Witness</span>
+            <span class="title title--down">Yourself</span>
+          </div>
+        </div>
+        <div class="content content--layout content--layout-1">
+          <p class="content__text" data-section="witness-yourself">
+            Every choice feels like a gamble without your inner witness consciousness. We loop
+            through the same emotions, wondering why nothing ever changes. Identity fragments
+            scatter across mirrors reflecting only unconscious behavioral patterns.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-section">
+      <h2>Self Integration Section</h2>
+      <div class="content-wrap">
+        <div class="content">
+          <div class="title-wrap">
+            <span class="title title--up">Self</span>
+            <span class="title title--down">Integration</span>
+          </div>
+        </div>
+        <div class="content content--layout content--layout-2">
+          <p class="content__text" data-section="self-integration">
+            Not an operating system. Not a belief system requiring blind faith. A self-regenerative
+            intelligence field built around your witness consciousness state. It learns with you,
+            guides without overriding your natural consciousness flow.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-section">
+      <h2>Decision Oracle Section</h2>
+      <div class="content-wrap">
+        <div class="content">
+          <div class="title-wrap">
+            <span class="title title--up">Decision</span>
+            <span class="title title--down">Oracle</span>
+          </div>
+        </div>
+        <div class="content content--layout content--layout-6">
+          <p class="content__text" data-section="decision-oracle">
+            Make decisions with clarity, not anxiety or fear clouding judgment. HRV tracking. Tattva
+            cycles. Weekly foresight integration for conscious decision making. A dashboard showing
+            when to act, when to wait for optimal timing.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script type="module">
+      import { initCTAManager } from './js/cta-manager.js';
+
+      // Initialize CTA manager for testing
+      document.addEventListener('DOMContentLoaded', () => {
+        console.log('Initializing CTA Manager for testing...');
+        const ctaManager = initCTAManager();
+        console.log('CTA Manager initialized:', ctaManager);
+      });
+    </script>
+  </body>
+</html>

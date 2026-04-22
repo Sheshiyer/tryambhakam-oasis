@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enhanced Text Animations Test</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background: #1a1a1a;
+        color: #fff;
+        line-height: 1.6;
+      }
+
+      .content-wrap {
+        margin: 100vh 0;
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 10px;
+      }
+
+      .title {
+        display: block;
+        font-size: 2em;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      .content__text {
+        font-size: 1.2em;
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .sentence {
+        display: inline;
+      }
+
+      #test-results {
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        background: rgba(0, 0, 0, 0.8);
+        padding: 20px;
+        border-radius: 5px;
+        max-width: 300px;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="test-results">
+      <h3>Animation Test Results</h3>
+      <div id="results-content">Loading...</div>
+    </div>
+
+    <!-- Test Content Sections -->
+    <div class="content-wrap">
+      <span class="title title--up">Witness</span>
+      <span class="title title--down">Yourself</span>
+      <p class="content__text">
+        Every choice feels like a gamble without your inner witness consciousness. We loop through
+        the same emotions, wondering why nothing ever changes. Identity fragments scatter across
+        mirrors reflecting only unconscious behavioral patterns.
+      </p>
+    </div>
+
+    <div class="content-wrap">
+      <span class="title title--up">Vedic</span>
+      <span class="title title--down">Intelligence</span>
+      <p class="content__text">
+        Vedic Intelligence. Western Precision. Biofield & Sonic Coherence unite mystically. Ancient
+        wisdom synthesized with modern consciousness frameworks for deep transformation. Jyotisha
+        meets Human Design. Koshas meet Gene Keys in sacred synthesis.
+      </p>
+    </div>
+
+    <div class="content-wrap">
+      <span class="title title--up">Mystical</span>
+      <span class="title title--down">Transformation</span>
+      <p class="content__text">
+        Consciousness and witness transformation through sacred Tryambakam OASIS integration. The
+        treasure is not the answer but the next question awaiting discovery. You are the code, the
+        coder, the runtime of consciousness itself.
+      </p>
+    </div>
+
+    <!-- Load GSAP and ScrollTrigger -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+    </script>
+
+    <!-- Load our modules -->
+    <script type="module">
+      import { runEnhancedTextAnimatorTests } from './js/enhanced-text-animator.test.js';
+      import { initEnhancedTextAnimations } from './js/enhanced-text-animator.js';
+
+      async function runTests() {
+        const resultsDiv = document.getElementById('results-content');
+
+        try {
+          resultsDiv.innerHTML = 'Initializing animations...';
+
+          // Initialize the enhanced text animations
+          await initEnhancedTextAnimations();
+
+          resultsDiv.innerHTML = 'Running tests...';
+
+          // Run the tests
+          const testsPassed = await runEnhancedTextAnimatorTests();
+
+          resultsDiv.innerHTML = testsPassed
+            ? '✓ All tests passed!<br>Scroll down to see animations.'
+            : '✗ Some tests failed. Check console for details.';
+        } catch (error) {
+          resultsDiv.innerHTML = `✗ Error: ${error.message}`;
+          console.error('Test error:', error);
+        }
+      }
+
+      // Wait for DOM to be ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', runTests);
+      } else {
+        runTests();
+      }
+    </script>
+  </body>
+</html>

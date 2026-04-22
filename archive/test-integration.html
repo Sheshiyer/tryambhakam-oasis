@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CTA Integration Test</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 2rem;
+        background: #0a0a0a;
+        color: #fff;
+        font-family: Arial, sans-serif;
+      }
+      .test-container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .content-wrap {
+        margin: 2rem 0;
+        padding: 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+      }
+      .content__text {
+        line-height: 1.6;
+        margin-bottom: 1rem;
+      }
+      .title-wrap {
+        margin-bottom: 1rem;
+      }
+      .title {
+        display: block;
+        font-size: 2rem;
+        font-weight: bold;
+      }
+      .status {
+        margin: 1rem 0;
+        padding: 1rem;
+        background: rgba(0, 100, 0, 0.2);
+        border-left: 4px solid #00ff00;
+      }
+      .error {
+        background: rgba(100, 0, 0, 0.2);
+        border-left-color: #ff0000;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="test-container">
+      <h1>CTA Management System Integration Test</h1>
+      <div id="status" class="status">Initializing...</div>
+
+      <div class="content-wrap">
+        <div class="title-wrap">
+          <span class="title">Witness Yourself</span>
+        </div>
+        <p class="content__text" data-section="witness-yourself">
+          Every choice feels like a gamble without your inner witness consciousness. We loop through
+          the same emotions, wondering why nothing ever changes.
+        </p>
+      </div>
+
+      <div class="content-wrap">
+        <div class="title-wrap">
+          <span class="title">Self Integration</span>
+        </div>
+        <p class="content__text" data-section="self-integration">
+          Not an operating system. Not a belief system requiring blind faith. A self-regenerative
+          intelligence field built around your witness consciousness state.
+        </p>
+      </div>
+
+      <div class="content-wrap">
+        <div class="title-wrap">
+          <span class="title">Decision Oracle</span>
+        </div>
+        <p class="content__text" data-section="decision-oracle">
+          Make decisions with clarity, not anxiety or fear clouding judgment. HRV tracking. Tattva
+          cycles. Weekly foresight integration for conscious decision making.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      // Mock GSAP and ScrollTrigger for testing
+      window.gsap = {
+        to: function (target, vars) {
+          console.log('GSAP.to called:', target, vars);
+          if (vars.onComplete) vars.onComplete();
+          return { duration: vars.duration || 0 };
+        },
+        set: function (target, vars) {
+          console.log('GSAP.set called:', target, vars);
+        },
+      };
+
+      window.ScrollTrigger = {
+        create: function (config) {
+          console.log('ScrollTrigger.create called:', config);
+          // Simulate immediate trigger for testing
+          setTimeout(() => {
+            if (config.onEnter) config.onEnter();
+          }, 100);
+          return {
+            kill: function () {
+              console.log('ScrollTrigger killed');
+            },
+          };
+        },
+        update: function () {
+          console.log('ScrollTrigger.update called');
+        },
+      };
+    </script>
+
+    <script type="module">
+      import { initCTAManager, getCTAManagerInstance } from './js/cta-manager.js';
+
+      const statusEl = document.getElementById('status');
+
+      function updateStatus(message, isError = false) {
+        statusEl.textContent = message;
+        statusEl.className = isError ? 'status error' : 'status';
+        console.log(isError ? 'ERROR:' : 'INFO:', message);
+      }
+
+      async function runIntegrationTest() {
+        try {
+          updateStatus('Step 1: Initializing CTA Manager...');
+
+          const ctaManager = initCTAManager();
+
+          if (!ctaManager) {
+            throw new Error('CTA Manager initialization returned null');
+          }
+
+          updateStatus('Step 2: Verifying CTA Manager instance...');
+
+          const instance = getCTAManagerInstance();
+          if (instance !== ctaManager) {
+            throw new Error('CTA Manager singleton pattern failed');
+          }
+
+          updateStatus('Step 3: Checking CTA configurations...');
+
+          const witnessConfig = ctaManager.getCTAConfig('witness-yourself');
+          if (!witnessConfig) {
+            throw new Error('Witness Yourself CTA config not found');
+          }
+
+          const integrationConfig = ctaManager.getCTAConfig('self-integration');
+          if (!integrationConfig) {
+            throw new Error('Self Integration CTA config not found');
+          }
+
+          updateStatus('Step 4: Verifying CTA elements were created...');
+
+          // Wait a bit for CTAs to be generated
+          setTimeout(() => {
+            const ctaElements = document.querySelectorAll('.section-cta');
+            console.log('Found CTA elements:', ctaElements.length);
+
+            if (ctaElements.length === 0) {
+              updateStatus('Warning: No CTA elements found in DOM', true);
+            } else {
+              updateStatus(
+                `Success! Found ${ctaElements.length} CTA elements. Integration test passed! ✅`
+              );
+
+              // Log details about each CTA
+              ctaElements.forEach((cta, index) => {
+                console.log(`CTA ${index + 1}:`, {
+                  text: cta.textContent,
+                  href: cta.href,
+                  className: cta.className,
+                  section: cta.getAttribute('data-section'),
+                });
+              });
+            }
+          }, 500);
+        } catch (error) {
+          updateStatus(`Integration test failed: ${error.message}`, true);
+          console.error('Full error:', error);
+        }
+      }
+
+      // Run test when DOM is ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', runIntegrationTest);
+      } else {
+        runIntegrationTest();
+      }
+    </script>
+  </body>
+</html>
